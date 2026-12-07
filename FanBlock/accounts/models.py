@@ -47,7 +47,7 @@ class User(AbstractUser):
     )
     is_verified = models.BooleanField(default=False)
     is_suspended = models.BooleanField(default=False)
-
+    
     favorite_clubs = models.ManyToManyField(
         Club,
         blank=True,
