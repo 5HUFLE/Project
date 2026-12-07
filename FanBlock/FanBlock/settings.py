@@ -144,3 +144,8 @@ MAILERS = {
         "BACKEND": "django.core.mail.backends.console.EmailBackend",
     },
 }
+
+DEFAULT_FROM_EMAIL = "noreply@fanblock.local" 
+LOGIN_URL = "accounts:login" 
+LOGIN_REDIRECT_URL = "accounts:profile" 
+LOGOUT_REDIRECT_URL = "accounts:login"
