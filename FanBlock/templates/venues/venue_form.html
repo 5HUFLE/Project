@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Register Venue | FanBlock{% endblock %}
+
+{% block content %}
+  <h1>Register a Venue</h1>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Submit for Approval</button>
+  </form>
+  <p><a href="{% url 'venues:list' %}">Cancel</a></p>
+{% endblock %}

@@ -23,4 +23,5 @@ urlpatterns = [
     path("accounts/", include("accounts.urls")),
     path("events/", include("events.urls")),
     path("", include("events.urls")),
+    path("venues/", include("venues.urls")),
 ]

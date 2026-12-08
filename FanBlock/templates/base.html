@@ -8,9 +8,13 @@
 <nav>
     <a href="{% url 'events:list' %}">FanBlock</a> |
     <a href="{% url 'events:list' %}">Events</a> |
+    <a href="{% url 'venues:list' %}">Venues</a> |
     {% if user.is_authenticated %}
       {% if user.can_create_events %}
         <a href="{% url 'events:create' %}">Create Event</a> |
+      {% endif %}
+      {% if user.role == "VENUE_OWNER" %}
+        <a href="{% url 'venues:my_venues' %}">My Venues</a> |
       {% endif %}
       <a href="{% url 'accounts:profile' %}">{{ user.username }}</a> |
       <form method="post" action="{% url 'accounts:logout' %}" style="display:inline;">

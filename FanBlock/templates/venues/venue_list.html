@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Approved Venues | FanBlock{% endblock %}
+
+{% block content %}
+  <h1>Approved Venues</h1>
+
+  {% if user.is_authenticated and user.role == "VENUE_OWNER" %}
+    <p><a href="{% url 'venues:create' %}">Register a Venue</a></p>
+  {% endif %}
+
+  <form method="get">
+    {{ filter_form.as_p }}
+    <button type="submit">Filter</button>
+    <a href="{% url 'venues:list' %}">Clear</a>
+  </form>
+
+  <hr>
+
+  {% if venues %}
+    <ul>
+      {% for venue in venues %}
+        <li>
+          <strong><a href="{% url 'venues:detail' venue.pk %}">{{ venue.name }}</a></strong><br>
+          {{ venue.address }}, {{ venue.city }} {{ venue.zip_code }}
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No approved venues found.</p>
+  {% endif %}
+{% endblock %}

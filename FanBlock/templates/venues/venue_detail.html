@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}{{ venue.name }} | FanBlock{% endblock %}
+
+{% block content %}
+  <h1>{{ venue.name }}</h1>
+  <p><strong>Status:</strong> {{ venue.get_verification_status_display }}</p>
+  <p><strong>Address:</strong> {{ venue.address }}, {{ venue.city }} {{ venue.zip_code }}</p>
+  <p><strong>Owner:</strong> {{ venue.owner.username }}</p>
+  <p>{{ venue.description }}</p>
+
+  {% if venue.services_and_offers %}
+    <h2>Services &amp; Offers</h2>
+    <p>{{ venue.services_and_offers }}</p>
+  {% endif %}
+
+  <hr>
+
+  <h2>Upcoming Events at this Venue</h2>
+  {% if upcoming_events %}
+    <ul>
+      {% for event in upcoming_events %}
+        <li>
+          <a href="{% url 'events:detail' event.pk %}">{{ event.title }}</a>
+          ({{ event.start_time }})
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No upcoming events scheduled here yet.</p>
+  {% endif %}
+
+  <p><a href="{% url 'venues:list' %}">Back to all venues</a></p>
+{% endblock %}

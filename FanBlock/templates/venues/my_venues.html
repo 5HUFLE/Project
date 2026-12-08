@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}My Venues | FanBlock{% endblock %}
+
+{% block content %}
+  <h1>My Venues</h1>
+  <p><a href="{% url 'venues:create' %}">Register a New Venue</a></p>
+
+  {% if venues %}
+    <ul>
+      {% for venue in venues %}
+        <li>
+          <strong><a href="{% url 'venues:detail' venue.pk %}">{{ venue.name }}</a></strong>
+          — Status: <strong>{{ venue.get_verification_status_display }}</strong><br>
+          {{ venue.city }} {{ venue.zip_code }}
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>You haven't registered any venues yet.</p>
+  {% endif %}
+{% endblock %}
