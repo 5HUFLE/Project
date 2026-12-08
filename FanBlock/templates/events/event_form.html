@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Create Event | FanBlock{% endblock %}
+
+{% block content %}
+  <h1>Create Event</h1>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Create Event</button>
+  </form>
+  <p><a href="{% url 'events:list' %}">Cancel</a></p>
+{% endblock %}

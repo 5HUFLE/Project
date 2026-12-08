@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}{{ event.title }} | FanBlock{% endblock %}
+
+{% block content %}
+  <h1>{{ event.title }}</h1>
+  <p><strong>Type:</strong> {{ event.get_event_type_display }}</p>
+  <p><strong>Organizer:</strong> {{ event.organizer.username }}</p>
+  <p><strong>Starts:</strong> {{ event.start_time }}</p>
+  <p><strong>Ends:</strong> {{ event.end_time }}</p>
+  <p>
+    <strong>Location:</strong> {{ event.location_name }}, {{ event.address }},
+    {{ event.city }} {{ event.zip_code }}
+  </p>
+  {% if event.venue %}
+    <p><strong>Verified Venue:</strong> {{ event.venue.name }}</p>
+  {% endif %}
+  {% if event.league %}<p><strong>League:</strong> {{ event.league }}</p>{% endif %}
+  {% if event.club %}<p><strong>Club:</strong> {{ event.club }}</p>{% endif %}
+  <p><strong>RSVPs:</strong> {{ rsvp_count }}</p>
+
+  <p>{{ event.description }}</p>
+
+  <hr>
+
+  {% if user.is_authenticated %}
+    <form method="post" action="{% url 'events:toggle_rsvp' event.pk %}">
+      {% csrf_token %}
+      {% if user_has_rsvped %}
+        <button type="submit">Cancel RSVP</button>
+      {% else %}
+        <button type="submit">RSVP to Event</button>
+      {% endif %}
+    </form>
+  {% else %}
+    <p><a href="{% url 'accounts:login' %}">Log in</a> to RSVP.</p>
+  {% endif %}
+
+  <p><a href="{% url 'events:list' %}">Back to all events</a></p>
+{% endblock %}

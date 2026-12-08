@@ -25,4 +25,34 @@
     {{ form.as_p }}
     <button type="submit">Save Changes</button>
   </form>
+
+  <hr>
+
+  <h2>My Organized Events</h2>
+  {% if organized_events %}
+    <ul>
+      {% for event in organized_events %}
+        <li>
+          <a href="{% url 'events:detail' event.pk %}">{{ event.title }}</a>
+          ({{ event.start_time }})
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>You haven't created any events yet.</p>
+  {% endif %}
+
+  <h2>My RSVPs</h2>
+  {% if user_rsvps %}
+    <ul>
+      {% for rsvp in user_rsvps %}
+        <li>
+          <a href="{% url 'events:detail' rsvp.event.pk %}">{{ rsvp.event.title }}</a>
+          ({{ rsvp.event.start_time }})
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>You haven't RSVPed to any events yet.</p>
+  {% endif %}
 {% endblock %}

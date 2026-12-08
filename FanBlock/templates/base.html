@@ -5,9 +5,13 @@
   <title>{% block title %}FanBlock{% endblock %}</title>
 </head>
 <body>
-  <nav>
-    <a href="{% url 'accounts:profile' %}">FanBlock</a> |
+<nav>
+    <a href="{% url 'events:list' %}">FanBlock</a> |
+    <a href="{% url 'events:list' %}">Events</a> |
     {% if user.is_authenticated %}
+      {% if user.can_create_events %}
+        <a href="{% url 'events:create' %}">Create Event</a> |
+      {% endif %}
       <a href="{% url 'accounts:profile' %}">{{ user.username }}</a> |
       <form method="post" action="{% url 'accounts:logout' %}" style="display:inline;">
         {% csrf_token %}

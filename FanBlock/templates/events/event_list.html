@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Upcoming Events | FanBlock{% endblock %}
+
+{% block content %}
+  <h1>Upcoming Events</h1>
+
+  <form method="get">
+    {{ filter_form.as_p }}
+    <button type="submit">Filter</button>
+    <a href="{% url 'events:list' %}">Clear</a>
+  </form>
+
+  <hr>
+
+  {% if events %}
+    <ul>
+      {% for event in events %}
+        <li>
+          <strong><a href="{% url 'events:detail' event.pk %}">{{ event.title }}</a></strong>
+          ({{ event.get_event_type_display }})<br>
+          When: {{ event.start_time }} to {{ event.end_time }}<br>
+          Where: {{ event.location_name }} — {{ event.city }} {{ event.zip_code }}
+          {% if event.venue %} (Venue: {{ event.venue.name }}){% endif %}<br>
+          RSVPs: {{ event.rsvp_count }}
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No upcoming events match your filters.</p>
+  {% endif %}
+{% endblock %}

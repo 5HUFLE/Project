@@ -102,7 +102,25 @@ def profile_view(request):
     else:
         form = ProfileUpdateForm(instance=request.user)
 
-    return render(request, "accounts/profile.html", {"form": form})
+    organized_events = request.user.organized_events.filter(
+        is_removed=False
+    ).order_by("start_time")
+
+    user_rsvps = (
+        request.user.rsvps.select_related("event")
+        .filter(event__is_removed=False)
+        .order_by("event__start_time")
+    )
+
+    return render(
+        request,
+        "accounts/profile.html",
+        {
+            "form": form,
+            "organized_events": organized_events,
+            "user_rsvps": user_rsvps,
+        },
+    )
 
 @login_required
 @require_POST
