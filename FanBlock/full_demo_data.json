@@ -1,0 +1,527 @@
+[
+{
+  "model": "accounts.league",
+  "pk": 2,
+  "fields": {
+    "name": "Premier League",
+    "slug": "premier-league",
+    "country": "England"
+  }
+},
+{
+  "model": "accounts.league",
+  "pk": 3,
+  "fields": {
+    "name": "La Liga",
+    "slug": "la-liga",
+    "country": "Spain"
+  }
+},
+{
+  "model": "accounts.league",
+  "pk": 4,
+  "fields": {
+    "name": "Serie A",
+    "slug": "serie-a",
+    "country": "Italy"
+  }
+},
+{
+  "model": "accounts.league",
+  "pk": 5,
+  "fields": {
+    "name": "Bundesliga",
+    "slug": "bundesliga",
+    "country": "Germany"
+  }
+},
+{
+  "model": "accounts.league",
+  "pk": 6,
+  "fields": {
+    "name": "MLS",
+    "slug": "mls",
+    "country": "USA"
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 3,
+  "fields": {
+    "name": "Arsenal",
+    "slug": "arsenal",
+    "country": "England",
+    "league": 2
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 4,
+  "fields": {
+    "name": "Chelsea",
+    "slug": "chelsea",
+    "country": "England",
+    "league": 2
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 5,
+  "fields": {
+    "name": "Liverpool",
+    "slug": "liverpool",
+    "country": "England",
+    "league": 2
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 6,
+  "fields": {
+    "name": "Manchester City",
+    "slug": "manchester-city",
+    "country": "England",
+    "league": 2
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 7,
+  "fields": {
+    "name": "Manchester United",
+    "slug": "manchester-united",
+    "country": "England",
+    "league": 2
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 8,
+  "fields": {
+    "name": "Tottenham Hotspur",
+    "slug": "tottenham-hotspur",
+    "country": "England",
+    "league": 2
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 9,
+  "fields": {
+    "name": "Real Madrid",
+    "slug": "real-madrid",
+    "country": "Spain",
+    "league": 3
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 10,
+  "fields": {
+    "name": "FC Barcelona",
+    "slug": "fc-barcelona",
+    "country": "Spain",
+    "league": 3
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 11,
+  "fields": {
+    "name": "Atlético Madrid",
+    "slug": "atletico-madrid",
+    "country": "Spain",
+    "league": 3
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 12,
+  "fields": {
+    "name": "AC Milan",
+    "slug": "ac-milan",
+    "country": "Italy",
+    "league": 4
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 13,
+  "fields": {
+    "name": "Inter Milan",
+    "slug": "inter-milan",
+    "country": "Italy",
+    "league": 4
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 14,
+  "fields": {
+    "name": "Juventus",
+    "slug": "juventus",
+    "country": "Italy",
+    "league": 4
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 15,
+  "fields": {
+    "name": "Bayern Munich",
+    "slug": "bayern-munich",
+    "country": "Germany",
+    "league": 5
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 16,
+  "fields": {
+    "name": "Borussia Dortmund",
+    "slug": "borussia-dortmund",
+    "country": "Germany",
+    "league": 5
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 17,
+  "fields": {
+    "name": "Inter Miami CF",
+    "slug": "inter-miami-cf",
+    "country": "USA",
+    "league": 6
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 18,
+  "fields": {
+    "name": "LAFC",
+    "slug": "lafc",
+    "country": "USA",
+    "league": 6
+  }
+},
+{
+  "model": "accounts.club",
+  "pk": 19,
+  "fields": {
+    "name": "Sporting Kansas City",
+    "slug": "sporting-kansas-city",
+    "country": "USA",
+    "league": 6
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "argon2$argon2id$v=19$m=102400,t=2,p=8$a0JTTUxGUEw1RGE3SEdtOThCS2U4Ng$PCuas+ULFE9oqIdNz3ETV5bKwm5U+my6Bji+lVvxbQI",
+    "last_login": "2026-12-08T23:42:24.322Z",
+    "is_superuser": true,
+    "username": "safal",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-07T20:57:47.483Z",
+    "email": "safal@fanblock.local",
+    "role": "FAN",
+    "is_verified": false,
+    "is_suspended": false,
+    "city": "Test2",
+    "zip_code": "",
+    "groups": [],
+    "user_permissions": [],
+    "favorite_clubs": [],
+    "favorite_leagues": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "argon2$argon2id$v=19$m=102400,t=2,p=8$cXJlQ1Y0MTRhRlA0V1BOYWhGQ2ZzcA$W/0W6TSOSCwywZStFBzfs8Gno1ahPExy/pJFdAKaD5w",
+    "last_login": "2026-12-09T17:50:40.362Z",
+    "is_superuser": false,
+    "username": "user1",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-07T21:05:55.247Z",
+    "email": "user1@fanblock.local",
+    "role": "FAN",
+    "is_verified": true,
+    "is_suspended": false,
+    "city": "Omaha",
+    "zip_code": "68102",
+    "groups": [],
+    "user_permissions": [],
+    "favorite_clubs": [],
+    "favorite_leagues": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "argon2$argon2id$v=19$m=102400,t=2,p=8$THF3V0R3dU1nTks0MHZLVmE4bTBsbg$QpJ0LqhZc+tKRo6ESUUTITaswIoICQHZASZmSF+mOW4",
+    "last_login": "2026-12-08T21:46:59.616Z",
+    "is_superuser": false,
+    "username": "Vowner1",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-08T21:36:54.679Z",
+    "email": "vowner1@local.com",
+    "role": "VENUE_OWNER",
+    "is_verified": true,
+    "is_suspended": false,
+    "city": "Omaha",
+    "zip_code": "68102",
+    "groups": [],
+    "user_permissions": [],
+    "favorite_clubs": [],
+    "favorite_leagues": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "argon2$argon2id$v=19$m=102400,t=2,p=8$WUd3aUhqUjFZWnBqR3Yxb3V0RktmOQ$Bv8eNUBj2ZLANjbLhsk5a3rbchTNKVLZIznw1bFSS1Q",
+    "last_login": "2026-12-09T17:51:32.570Z",
+    "is_superuser": false,
+    "username": "staff1",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-08T23:36:10Z",
+    "email": "staff@fanblock.local",
+    "role": "FAN",
+    "is_verified": true,
+    "is_suspended": false,
+    "city": "",
+    "zip_code": "",
+    "groups": [],
+    "user_permissions": [],
+    "favorite_clubs": [],
+    "favorite_leagues": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "argon2$argon2id$v=19$m=102400,t=2,p=8$VGlNN2VtMTZVZkRUb2xScGlaNEFpRQ$MPtwLTcDBoEBZR/z8fg63XXDEEL15BsrnZyKsO8I+yA",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "demo_owner",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-09T17:49:23.882Z",
+    "email": "owner@fanblock.local",
+    "role": "VENUE_OWNER",
+    "is_verified": true,
+    "is_suspended": false,
+    "city": "",
+    "zip_code": "",
+    "groups": [],
+    "user_permissions": [],
+    "favorite_clubs": [],
+    "favorite_leagues": []
+  }
+},
+{
+  "model": "events.event",
+  "pk": 1,
+  "fields": {
+    "organizer": [
+      "user1"
+    ],
+    "venue": null,
+    "event_type": "WATCH_PARTY",
+    "title": "Watch Party 1",
+    "description": "This is a test watch party 1",
+    "location_name": "Milo Bail",
+    "address": "Omaha",
+    "city": "Omaha",
+    "zip_code": "68102",
+    "club": null,
+    "league": null,
+    "start_time": "2026-12-18T19:03:00Z",
+    "end_time": "2026-12-25T14:03:00Z",
+    "is_removed": false,
+    "created_at": "2026-12-08T20:03:48.307Z"
+  }
+},
+{
+  "model": "events.event",
+  "pk": 2,
+  "fields": {
+    "organizer": [
+      "user1"
+    ],
+    "venue": null,
+    "event_type": "FAN_MEETUP",
+    "title": "Fan Meetup 1",
+    "description": "Test Fan Meetup 1",
+    "location_name": "Milo",
+    "address": "Omaha",
+    "city": "Omaha",
+    "zip_code": "68102",
+    "club": null,
+    "league": null,
+    "start_time": "2026-12-25T14:04:00Z",
+    "end_time": "2026-12-26T14:04:00Z",
+    "is_removed": false,
+    "created_at": "2026-12-08T20:04:36.471Z"
+  }
+},
+{
+  "model": "events.event",
+  "pk": 3,
+  "fields": {
+    "organizer": [
+      "Vowner1"
+    ],
+    "venue": 1,
+    "event_type": "WATCH_PARTY",
+    "title": "Awesome watch party",
+    "description": "watch party",
+    "location_name": "Venue 1 locatoin",
+    "address": "venue 1 address",
+    "city": "city",
+    "zip_code": "12345",
+    "club": null,
+    "league": null,
+    "start_time": "2026-12-25T15:40:00Z",
+    "end_time": "2026-12-31T15:40:00Z",
+    "is_removed": false,
+    "created_at": "2026-12-08T21:41:15.228Z"
+  }
+},
+{
+  "model": "venues.venue",
+  "pk": 1,
+  "fields": {
+    "owner": [
+      "Vowner1"
+    ],
+    "name": "Venue 1",
+    "address": "Location",
+    "city": "Omaha",
+    "zip_code": "68102",
+    "description": "Venue 1 is an awesome sports bar",
+    "services_and_offers": "BOGO local draft and wings.",
+    "verification_status": "APPROVED",
+    "association_proof": "Business website.com",
+    "approved_by": null,
+    "approved_at": null,
+    "created_at": "2026-12-08T21:38:42.745Z",
+    "updated_at": "2026-12-08T21:40:20.983Z"
+  }
+},
+{
+  "model": "venues.venue",
+  "pk": 2,
+  "fields": {
+    "owner": [
+      "demo_owner"
+    ],
+    "name": "The Pitchside Pub",
+    "address": "1204 Farnam St",
+    "city": "Omaha",
+    "zip_code": "68102",
+    "description": "Dedicated soccer pub showing early-morning Premier League and Champions League matches with full sound.",
+    "services_and_offers": "20+ HD screens, matchday breakfast menu, $5 draft specials during kickoffs.",
+    "verification_status": "APPROVED",
+    "association_proof": "Business license #NE-88412 and official website listing.",
+    "approved_by": null,
+    "approved_at": null,
+    "created_at": "2026-12-09T17:49:24.050Z",
+    "updated_at": "2026-12-09T17:49:24.050Z"
+  }
+},
+{
+  "model": "venues.venue",
+  "pk": 3,
+  "fields": {
+    "owner": [
+      "demo_owner"
+    ],
+    "name": "Corner Flag Taproom",
+    "address": "3420 N Clark St",
+    "city": "Chicago",
+    "zip_code": "60657",
+    "description": "Neighborhood sports bar with a large outdoor patio and supporter group scarf wall.",
+    "services_and_offers": "Reserved supporter sections, projector wall, weekend brunch.",
+    "verification_status": "APPROVED",
+    "association_proof": "Verified Google Business profile and lease agreement.",
+    "approved_by": null,
+    "approved_at": null,
+    "created_at": "2026-12-09T17:49:24.051Z",
+    "updated_at": "2026-12-09T17:49:24.051Z"
+  }
+},
+{
+  "model": "venues.venue",
+  "pk": 4,
+  "fields": {
+    "owner": [
+      "demo_owner"
+    ],
+    "name": "90th Minute Social",
+    "address": "415 W 14th St",
+    "city": "New York",
+    "zip_code": "10014",
+    "description": "Craft beer hall hosting MLS, La Liga, and international tournament watch parties.",
+    "services_and_offers": "Private watch-party rooms, stadium audio, late-night kitchen.",
+    "verification_status": "APPROVED",
+    "association_proof": "NY liquor license #1309421.",
+    "approved_by": null,
+    "approved_at": null,
+    "created_at": "2026-12-09T17:49:24.052Z",
+    "updated_at": "2026-12-09T17:49:24.052Z"
+  }
+},
+{
+  "model": "venues.venue",
+  "pk": 5,
+  "fields": {
+    "owner": [
+      "demo_owner"
+    ],
+    "name": "Stoppage Time Lounge",
+    "address": "710 Main St",
+    "city": "Kansas City",
+    "zip_code": "64105",
+    "description": "New downtown soccer lounge awaiting verification.",
+    "services_and_offers": "12 screens, coffee & espresso bar for 6:30 AM kickoffs.",
+    "verification_status": "PENDING",
+    "association_proof": "Submitted utility bill and Instagram handle @stoppagetimelounge.",
+    "approved_by": null,
+    "approved_at": null,
+    "created_at": "2026-12-09T17:49:24.053Z",
+    "updated_at": "2026-12-09T17:49:24.053Z"
+  }
+},
+{
+  "model": "moderation.eventreport",
+  "pk": 1,
+  "fields": {
+    "reporter": [
+      "user1"
+    ],
+    "event": 3,
+    "reason": "FAKE_EVENT",
+    "details": "This is a test report.",
+    "status": "OPEN",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "created_at": "2026-12-09T17:51:06.825Z"
+  }
+}
+]
