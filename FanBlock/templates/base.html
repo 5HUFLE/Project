@@ -10,6 +10,9 @@
     <a href="{% url 'events:list' %}">Events</a> |
     <a href="{% url 'venues:list' %}">Venues</a> |
     {% if user.is_authenticated %}
+      {% if user.is_staff %}
+        <a href="{% url 'moderation:dashboard' %}">Moderation</a> |
+      {% endif %}
       {% if user.can_create_events %}
         <a href="{% url 'events:create' %}">Create Event</a> |
       {% endif %}

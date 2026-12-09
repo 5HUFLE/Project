@@ -36,4 +36,8 @@
   {% endif %}
 
   <p><a href="{% url 'events:list' %}">Back to all events</a></p>
+
+  {% if user.is_authenticated %}
+    <p><a href="{% url 'moderation:report_event' event.pk %}">Report this event</a></p>
+  {% endif %}
 {% endblock %}

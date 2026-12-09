@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Moderation Dashboard | FanBlock{% endblock %}
+
+{% block content %}
+  <h1>Moderation Dashboard</h1>
+
+  <h2>Pending Venues ({{ pending_venues|length }})</h2>
+  {% if pending_venues %}
+    <ul>
+      {% for venue in pending_venues %}
+        <li>
+          <strong><a href="{% url 'venues:detail' venue.pk %}">{{ venue.name }}</a></strong>
+          ({{ venue.city }} {{ venue.zip_code }}) — Owner: {{ venue.owner.username }}<br>
+          <strong>Association Proof:</strong> {{ venue.association_proof }}<br>
+          <form method="post" action="{% url 'moderation:review_venue' venue.pk %}" style="display:inline;">
+            {% csrf_token %}
+            <button type="submit" name="action" value="approve">Approve</button>
+            <button type="submit" name="action" value="reject">Reject</button>
+          </form>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No pending venues.</p>
+  {% endif %}
+
+  <hr>
+
+  <h2>Open Event Reports ({{ open_reports|length }})</h2>
+  {% if open_reports %}
+    <ul>
+      {% for report in open_reports %}
+        <li>
+          <strong>Report #{{ report.pk }}</strong> by {{ report.reporter.username }}<br>
+          <strong>Event:</strong> <a href="{% url 'events:detail' report.event.pk %}">{{ report.event.title }}</a><br>
+          <strong>Reason:</strong> {{ report.get_reason_display }}<br>
+          <strong>Details:</strong> {{ report.details }}<br>
+          <form method="post" action="{% url 'moderation:resolve_report' report.pk %}" style="display:inline;">
+            {% csrf_token %}
+            <button type="submit" name="action" value="dismiss">Dismiss</button>
+            <button type="submit" name="action" value="remove_event">Remove Event</button>
+            <button type="submit" name="action" value="suspend_organizer">Suspend Organizer</button>
+          </form>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No open reports.</p>
+  {% endif %}
+{% endblock %}
